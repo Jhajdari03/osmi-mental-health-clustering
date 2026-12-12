@@ -1,0 +1,375 @@
+{
+  "source_csv": "mental-heath-in-tech-2016_20161114.csv",
+  "raw_rows": 1433,
+  "raw_columns": 63,
+  "age_outlier_rows_removed": 5,
+  "age_outlier_values": [
+    3,
+    15,
+    17,
+    99,
+    323
+  ],
+  "gender_unique_raw": 69,
+  "gender_unique_after": 3,
+  "work_position_combinations": 264,
+  "work_position_roles": 12,
+  "features_removed": 18,
+  "features_retained": 45,
+  "imputation_gated_cells": 5852,
+  "imputation_residual_cells": 229,
+  "encoded_feature_count": 193,
+  "one_hot_features": 44,
+  "rare_categories_grouped": {
+    "what_country_do_you_live_in": 44,
+    "what_country_do_you_work_in": 45
+  },
+  "cramers_v_top_pairs": [
+    {
+      "feature_a": "are_you_self_employed",
+      "feature_b": "have_you_heard_of_or_observed_negative_consequences_for_co_workers_who_have_been_open_about_mental_health_issues_in_your_workplace",
+      "cramers_v": 0.9996493073712952
+    },
+    {
+      "feature_a": "are_you_self_employed",
+      "feature_b": "is_your_employer_primarily_a_tech_company_organization",
+      "cramers_v": 0.9996493073712952
+    },
+    {
+      "feature_a": "are_you_self_employed",
+      "feature_b": "do_you_feel_that_your_employer_takes_mental_health_as_seriously_as_physical_health",
+      "cramers_v": 0.9992984916709423
+    },
+    {
+      "feature_a": "are_you_self_employed",
+      "feature_b": "do_you_think_that_discussing_a_mental_health_disorder_with_your_employer_would_have_negative_consequences",
+      "cramers_v": 0.9992984916709423
+    },
+    {
+      "feature_a": "are_you_self_employed",
+      "feature_b": "do_you_think_that_discussing_a_physical_health_issue_with_your_employer_would_have_negative_consequences",
+      "cramers_v": 0.9992984916709423
+    }
+  ],
+  "cramers_v_pairs_above_0_5": 182,
+  "spearman_strongest_pair": [
+    "interference (treated)",
+    "interference (untreated)"
+  ],
+  "spearman_strongest_rho": 0.29918468475237897,
+  "pca_components_for_90pct": 81,
+  "pca_pc1_pc2_explained_variance": 0.1910084956427136,
+  "best_k_by_silhouette": 3,
+  "best_silhouette_score": 0.1559327871238208,
+  "ward_cut_sizes": [
+    241,
+    165,
+    1022
+  ],
+  "ward_vs_kmeans_ari": 0.973105720401833,
+  "dbscan_grid": [
+    {
+      "min_samples": 5,
+      "eps_quantile": 0.85,
+      "eps": 13.7,
+      "clusters": 3,
+      "noise_share": 0.0896
+    },
+    {
+      "min_samples": 5,
+      "eps_quantile": 0.9,
+      "eps": 14.29,
+      "clusters": 2,
+      "noise_share": 0.0497
+    },
+    {
+      "min_samples": 5,
+      "eps_quantile": 0.95,
+      "eps": 15.03,
+      "clusters": 2,
+      "noise_share": 0.0196
+    },
+    {
+      "min_samples": 10,
+      "eps_quantile": 0.85,
+      "eps": 14.34,
+      "clusters": 1,
+      "noise_share": 0.0602
+    },
+    {
+      "min_samples": 10,
+      "eps_quantile": 0.9,
+      "eps": 14.88,
+      "clusters": 1,
+      "noise_share": 0.0385
+    },
+    {
+      "min_samples": 10,
+      "eps_quantile": 0.95,
+      "eps": 15.75,
+      "clusters": 1,
+      "noise_share": 0.0161
+    }
+  ],
+  "dbscan_eps": 14.29,
+  "dbscan_noise_share": 0.0497,
+  "dbscan_cluster_count": 2,
+  "cluster_sizes": {
+    "0": 1011,
+    "1": 249,
+    "2": 168
+  },
+  "no_routing_check": {
+    "explicit_na_columns_removed": 25,
+    "silhouette_by_k": {
+      "2": 0.055960565366945214,
+      "3": 0.05149808611080908,
+      "4": 0.05772812004195968,
+      "5": 0.059280767713178556,
+      "6": 0.061779916290254346,
+      "7": 0.058068561037679475,
+      "8": 0.06063045941619981,
+      "9": 0.05791333363525328,
+      "10": 0.041617019694625335
+    },
+    "best_k": 6,
+    "k2_ari_vs_diagnosis_descriptive": 0.6756721003739792
+  },
+  "scaling_sensitivity_check": {
+    "silhouette_by_k": {
+      "2": 0.16139023567125924,
+      "3": 0.11314588940608516,
+      "4": 0.12241400129301724,
+      "5": 0.10774079135470176,
+      "6": 0.09898688141711277,
+      "7": 0.08778712755711647,
+      "8": 0.07812491853007308,
+      "9": 0.07602450908232836,
+      "10": 0.07408851768504933
+    },
+    "best_k": 2,
+    "ari_vs_main_same_k": 0.3626830009266307,
+    "ari_best_vs_main": 0.7027915401345398
+  },
+  "segment_attitude_profile": {
+    "0": {
+      "share_currently_disorder_yes": 0.39861523244312563,
+      "share_open_to_share": 0.629080118694362
+    },
+    "1": {
+      "share_currently_disorder_yes": 0.44176706827309237,
+      "share_open_to_share": 0.642570281124498
+    },
+    "2": {
+      "share_currently_disorder_yes": 0.3630952380952381,
+      "share_open_to_share": 0.5535714285714286
+    }
+  },
+  "core_workforce_stage2": {
+    "respondents": 1011,
+    "silhouette_by_k": {
+      "2": 0.05896000274734249,
+      "3": 0.04854737513807706,
+      "4": 0.03998206411165233,
+      "5": 0.036285050659694444,
+      "6": 0.03515223024786721,
+      "7": 0.050080180155488645,
+      "8": 0.03490013950998776,
+      "9": 0.04049994173998315,
+      "10": 0.03592306332119593
+    },
+    "best_k": 2,
+    "cluster_sizes": [
+      437,
+      574
+    ],
+    "diagnosed_share_by_cluster": {
+      "0": 0.032036613272311214,
+      "1": 0.8693379790940766
+    },
+    "ari_vs_diagnosis": 0.6785580337714278
+  },
+  "climate_segmentation": {
+    "respondents": 1142,
+    "items": 11,
+    "encoded_columns": 37,
+    "selection_rule": "largest k with every segment's mean bootstrap Jaccard >= 0.85",
+    "selected_k": 3,
+    "model_selection": [
+      {
+        "k": 2,
+        "inertia": 6608.653,
+        "silhouette_score": 0.117,
+        "min_bootstrap_jaccard": 0.9401,
+        "mean_bootstrap_jaccard": 0.951,
+        "ward_ari": 0.505
+      },
+      {
+        "k": 3,
+        "inertia": 6168.2319,
+        "silhouette_score": 0.0992,
+        "min_bootstrap_jaccard": 0.9129,
+        "mean_bootstrap_jaccard": 0.9305,
+        "ward_ari": 0.4402
+      },
+      {
+        "k": 4,
+        "inertia": 5875.8533,
+        "silhouette_score": 0.0907,
+        "min_bootstrap_jaccard": 0.7301,
+        "mean_bootstrap_jaccard": 0.8207,
+        "ward_ari": 0.3569
+      },
+      {
+        "k": 5,
+        "inertia": 5677.422,
+        "silhouette_score": 0.0873,
+        "min_bootstrap_jaccard": 0.5339,
+        "mean_bootstrap_jaccard": 0.631,
+        "ward_ari": 0.3373
+      },
+      {
+        "k": 6,
+        "inertia": 5503.592,
+        "silhouette_score": 0.0842,
+        "min_bootstrap_jaccard": 0.5509,
+        "mean_bootstrap_jaccard": 0.6495,
+        "ward_ari": 0.2617
+      },
+      {
+        "k": 7,
+        "inertia": 5366.3735,
+        "silhouette_score": 0.0798,
+        "min_bootstrap_jaccard": 0.4514,
+        "mean_bootstrap_jaccard": 0.6111,
+        "ward_ari": 0.2937
+      },
+      {
+        "k": 8,
+        "inertia": 5255.2858,
+        "silhouette_score": 0.0778,
+        "min_bootstrap_jaccard": 0.3996,
+        "mean_bootstrap_jaccard": 0.5451,
+        "ward_ari": 0.2956
+      }
+    ],
+    "silhouette_selected": 0.09915413085169024,
+    "ward_ari_selected": 0.44018646693530145,
+    "segment_sizes": {
+      "Supported": 362,
+      "Uncertain": 468,
+      "Unsupported": 312
+    },
+    "segment_shares": {
+      "Supported": 0.3169877408056042,
+      "Uncertain": 0.4098073555166375,
+      "Unsupported": 0.2732049036777583
+    },
+    "bootstrap_jaccard_by_segment": {
+      "Unsupported": 0.9539767282903402,
+      "Supported": 0.9246410383048601,
+      "Uncertain": 0.9129393510442615
+    },
+    "answer_valence_shares": {
+      "Supported": {
+        "favorable": 0.6544,
+        "uncertain": 0.2019,
+        "unfavorable": 0.1268,
+        "not applicable": 0.0168
+      },
+      "Uncertain": {
+        "favorable": 0.2756,
+        "uncertain": 0.4479,
+        "unfavorable": 0.2595,
+        "not applicable": 0.0169
+      },
+      "Unsupported": {
+        "favorable": 0.1981,
+        "uncertain": 0.2567,
+        "unfavorable": 0.5274,
+        "not applicable": 0.0178
+      }
+    },
+    "pca_2d_explained_variance": 0.2510844631818315,
+    "context": {
+      "Being identified would hurt career": {
+        "Supported": 0.2376,
+        "Uncertain": 0.4338,
+        "Unsupported": 0.766,
+        "all_employees": 0.4623,
+        "cramers_v_with_segment": 0.4068
+      },
+      "Coworkers would view me negatively": {
+        "Supported": 0.1022,
+        "Uncertain": 0.2286,
+        "Unsupported": 0.6186,
+        "all_employees": 0.2951,
+        "cramers_v_with_segment": 0.4486
+      },
+      "Saw badly handled MH response": {
+        "Supported": 0.2624,
+        "Uncertain": 0.2628,
+        "Unsupported": 0.3365,
+        "all_employees": 0.2828,
+        "cramers_v_with_segment": 0.06
+      },
+      "Open with friends/family": {
+        "Supported": 0.7707,
+        "Uncertain": 0.6218,
+        "Unsupported": 0.4487,
+        "all_employees": 0.6217,
+        "cramers_v_with_segment": 0.251
+      },
+      "Manages people (team lead/executive)": {
+        "Supported": 0.3094,
+        "Uncertain": 0.2009,
+        "Unsupported": 0.1859,
+        "all_employees": 0.2312,
+        "cramers_v_with_segment": 0.1202
+      },
+      "Company with >1000 employees": {
+        "Supported": 0.2293,
+        "Uncertain": 0.1688,
+        "Unsupported": 0.2981,
+        "all_employees": 0.2233,
+        "cramers_v_with_segment": 0.119
+      },
+      "Never works remotely": {
+        "Supported": 0.1961,
+        "Uncertain": 0.265,
+        "Unsupported": 0.3942,
+        "all_employees": 0.2785,
+        "cramers_v_with_segment": 0.166
+      },
+      "Diagnosed by a professional": {
+        "Supported": 0.4945,
+        "Uncertain": 0.4765,
+        "Unsupported": 0.5224,
+        "all_employees": 0.4947,
+        "cramers_v_with_segment": 0.0
+      },
+      "Currently has a disorder": {
+        "Supported": 0.4227,
+        "Uncertain": 0.3504,
+        "Unsupported": 0.4263,
+        "all_employees": 0.394,
+        "cramers_v_with_segment": 0.0616
+      }
+    }
+  },
+  "segment_age_profile": {
+    "0": {
+      "median_age": 33.0,
+      "share_25_or_younger": 0.09099901088031652
+    },
+    "1": {
+      "median_age": 35.0,
+      "share_25_or_younger": 0.04417670682730924
+    },
+    "2": {
+      "median_age": 28.0,
+      "share_25_or_younger": 0.38095238095238093
+    }
+  },
+  "final_rows": 1428
+}
